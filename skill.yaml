@@ -1,0 +1,5 @@
+name: github_gemini_automation
+title: GitHub Automation with Gemini
+description: Run routine GitHub work by pairing Gemini-generated drafts with the coordinator's verification, keeping approval rules intact.
+category: Work and knowledge
+include_in_prompt: false
